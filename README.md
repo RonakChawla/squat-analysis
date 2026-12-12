@@ -23,3 +23,11 @@ python-multipart	    0.0.20
 3. Recommended pip version
 Upgrade pip inside your Python 3.11 virtual environment:
 python -m pip install --upgrade pip
+
+4. After extracting the zip folder in the repo, run below commands:
+   i. cd squatlab/backend
+   ii. python -m venv .venv
+   iii. pip install -r requirements.txt
+   iv. uvicorn app:app --reload
+
+5. Open http://127.0.0.1:8000.
